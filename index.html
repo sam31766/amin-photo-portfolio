@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A personal photography portfolio by Amin Mohammad Samiul.">
+  <title>Amin Mohammad Samiul — Photo Journal</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="page">
+    <header id="header">
+      <a class="wordmark" href="#home" aria-label="Amin Mohammad Samiul photography, home">
+        <span class="wordmark__initials" aria-hidden="true">AMS</span>
+        <span class="wordmark__name">Amin Mohammad Samiul<small>Photo journal</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+      </nav>
+    </header>
+
+    <main id="body">
+      <div class="content">
+        <section class="hero" id="home" aria-labelledby="hero-title">
+          <figure class="hero__photo">
+            <img src="images/mount-fuji-watcher.jpg" alt="A person and a bird sit beside the water with Mount Fuji in the distance." width="1800" height="1199">
+          </figure>
+          <div class="hero__copy">
+            <p class="eyebrow">A personal photography portfolio</p>
+            <h1 id="hero-title">Stories in the <em>everyday.</em></h1>
+            <p class="hero__intro">A small collection of moments noticed in light, movement, and the places in between.</p>
+            <a class="button-link" href="#gallery">Explore the photographs <span aria-hidden="true">↓</span></a>
+            <p class="template-credit">
+              Template source:
+              <a href="https://freewebsitetemplates.com/preview/photographywebsitetemplate/" target="_blank" rel="noopener noreferrer">Photography Website Template</a>
+            </p>
+          </div>
+        </section>
+
+        <section class="photo-prompt" id="idea" aria-labelledby="prompt-title">
+          <div>
+            <p class="eyebrow">A little creative exercise</p>
+            <h2 id="prompt-title">Find your next frame</h2>
+          </div>
+          <form id="photo-prompt-form">
+            <label for="subject-input">Give me a subject or feeling</label>
+            <div class="prompt-controls">
+              <input id="subject-input" name="subject" type="text" maxlength="60" placeholder="For example: rain, birds, quiet" autocomplete="off">
+              <button class="button-link" type="submit">Make an idea</button>
+            </div>
+            <p class="prompt-output" id="prompt-output" aria-live="polite">Type a word and get a photo idea to try.</p>
+          </form>
+        </section>
+
+        <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">The full photo collection</p>
+              <h2 id="gallery-title">A few things I noticed</h2>
+            </div>
+            <p>Thirteen more photographs from the places and moments around me.</p>
+          </div>
+          <div class="gallery-grid">
+            <figure class="photo-card">
+              <img src="images/quiet-visitor.jpg" alt="A monkey sits among sunlit grass." width="1800" height="1200" loading="lazy">
+            </figure>
+            <figure class="photo-card">
+              <img src="images/bird-in-flight.jpg" alt="A bird in flight passes a street lamp against the open sky." width="1800" height="1182" loading="lazy">
+            </figure>
+            <figure class="photo-card">
+              <img src="images/city-birds.jpg" alt="Two birds perch on angled poles above a city scene." width="1800" height="1352" loading="lazy">
+            </figure>
+            <figure class="photo-card">
+              <img src="images/river-crossing.jpg" alt="A small boat crosses a calm river beneath a distant bridge." width="1800" height="1440" loading="lazy">
+            </figure>
+            <figure class="photo-card">
+              <img src="images/shoreline-dog.jpg" alt="A dog rests on a beach while people walk along the shore." width="1350" height="1800" loading="lazy">
+            </figure>
+            <figure class="photo-card">
+              <img src="images/street-friends.jpg" alt="Two friends share a moment beside a stack of wooden drawers." width="1800" height="1800" loading="lazy">
+            </figure>
+            <figure class="photo-card">
+              <img src="images/debris-street.jpg" alt="A person stands among scattered materials in a street." width="1200" height="1800" loading="lazy">
+            </figure>
+            <figure class="photo-card">
+              <img src="images/misty-road.jpg" alt="A person carries a load along a quiet road in the morning mist." width="1200" height="1800" loading="lazy">
+            </figure>
+            <figure class="photo-card">
+              <img src="images/water-reflection.jpg" alt="A person’s reflection shimmers in rippling water." width="828" height="1095" loading="lazy">
+            </figure>
+            <figure class="photo-card">
+              <img src="images/dog-in-palms.jpg" alt="A dog looks through a frame of long palm leaves." width="1351" height="1800" loading="lazy">
+            </figure>
+            <figure class="photo-card">
+              <img src="images/handcart-road.jpg" alt="A person moves a loaded handcart along a tree-lined road." width="1800" height="1390" loading="lazy">
+            </figure>
+            <figure class="photo-card">
+              <img src="images/rocky-shore.jpg" alt="A person stands among smooth stones beside a hazy shoreline." width="1800" height="1200" loading="lazy">
+            </figure>
+            <figure class="photo-card">
+              <img src="images/hillside-walker.jpg" alt="A lone figure walks across pale ground below a wooded hillside." width="1298" height="1800" loading="lazy">
+            </figure>
+          </div>
+        </section>
+
+        <section class="about" id="about" aria-labelledby="about-title">
+          <p class="eyebrow">Behind the camera</p>
+          <h2 id="about-title">Hello, I’m Amin.</h2>
+          <p>This photo journal is a place to share the scenes that make me pause: a passing bird, a quiet landscape, or a detail that might otherwise go unnoticed.</p>
+        </section>
+      </div>
+    </main>
+
+    <footer id="footer">
+      <p class="footer__owner">Amin Mohammad Samiul <span>·</span> 26224506</p>
+      <p class="footer__copyright">© <span id="copyright-year"></span> Amin Mohammad Samiul. All rights reserved.</p>
+      <a href="https://freewebsitetemplates.com/preview/photographywebsitetemplate/" target="_blank" rel="noopener noreferrer">Original Photography Website Template</a>
+    </footer>
+  </div>
+
+  <dialog class="welcome-dialog" id="welcome-dialog" aria-labelledby="welcome-title">
+    <div class="welcome-dialog__content">
+      <p class="eyebrow">Welcome</p>
+      <h2 id="welcome-title">Thanks for stopping by.</h2>
+      <p>Take a look around my photo journal and find a moment that speaks to you.</p>
+      <button class="button-link" type="button" data-close-welcome>Enter the portfolio</button>
+    </div>
+  </dialog>
+</body>
+</html>
